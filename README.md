@@ -127,4 +127,3 @@ budget_bot/
 ├── README.md           # Эта инструкция
 └── budget_data.xlsx    # Создаётся автоматически
 ```
-# budget_bot
